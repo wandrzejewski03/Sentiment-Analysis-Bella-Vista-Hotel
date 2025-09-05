@@ -21,8 +21,10 @@ The main goal was to do sentiment analysis on hotel reviews using Machine Learni
 Later I scraped the first page of reviews from my hotel (TripAdvisor) and ran the trained model on them.  
 The model worked quite well — for example:  
 
+For this review model predicted positive and was correct.
 ![Positive review prediction example](PositiveExample.png)
 
+For this review model predicted negative and was correct.
 ![Negative review prediction example](NegativeExample.png)
 
 (In the Colab notebook you can see predictions for all scraped reviews.)  
